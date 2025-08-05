@@ -1,0 +1,13 @@
+{
+    "bricks": {
+        "lb_page": {
+            "path": "bricks/lb_page"
+        },
+        "lb_list": {
+            "path": "bricks/lb_list"
+        },
+        "lb_detail": {
+            "path": "bricks/lb_detail"
+        }
+    }
+}
