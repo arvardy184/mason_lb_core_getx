@@ -6,13 +6,13 @@
 
 ## Add LbCore Bricks
 ```sh
-mason add -g lb_page --git-url https://github.com/BlastTea/mason_lb_core_getx --git-path bricks/lb_page
+mason add -g lb_page --git-url https://github.com/arvardy184/mason_lb_core_getx --git-path bricks/lb_page
 ```
 ```sh
-mason add -g lb_list --git-url https://github.com/BlastTea/mason_lb_core_getx --git-path bricks/lb_list
+mason add -g lb_list --git-url https://github.com/arvardy184/mason_lb_core_getx --git-path bricks/lb_list
 ```
 ```sh
-mason add -g lb_detail --git-url https://github.com/BlastTea/mason_lb_core_getx --git-path bricks/lb_detail
+mason add -g lb_detail --git-url https://github.com/arvardy184/mason_lb_core_getx --git-path bricks/lb_detail
 ```
 
 - [Official Mason Documentation][2]
